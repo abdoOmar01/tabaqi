@@ -44,6 +44,18 @@ jobs:
       - run: npm run android:sync
       - run: ./gradlew assembleDebug --no-daemon
         working-directory: android
+      - name: Check the APK
+        run: |
+          apk=android/app/build/outputs/apk/debug/app-debug.apk
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$tools/aapt2" dump badging "$apk" | tee badging.txt | head -5
+          grep -q "package: name='io.github.abdoomar01.bodyplan' versionCode='$GITHUB_RUN_NUMBER'" badging.txt
+          unzip -l "$apk" > files.txt
+          grep -q "assets/public/index.html" files.txt
+          grep -qE "assets/public/assets/index-.*\.js" files.txt
+          # Same key every time, or updates would refuse to install.
+          "$tools/apksigner" verify --print-certs "$apk" | tee certs.txt
+          grep -qi "b450aaed47327108e03320722b2c5895fd3864f6b09091fa1d1e2ee8f5159191" certs.txt
       - uses: actions/upload-artifact@v6
         with:
           name: body-plan-apk
