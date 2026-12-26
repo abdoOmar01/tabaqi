@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from '@capacitor/cli'
 
 const config: CapacitorConfig = {
-  appId: 'io.github.abdoomar01.bodyplan',
-  appName: 'Body Plan',
+  appId: 'io.github.abdoomar01.tabaqi',
+  appName: 'Tabaqi',
   webDir: 'dist',
 }
 

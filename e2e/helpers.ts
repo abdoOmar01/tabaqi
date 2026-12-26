@@ -16,7 +16,7 @@ interface Setup {
 /** Welcome -> profile -> InBody result -> plan. */
 export async function onboard(page: Page, { lang = 'en', weight = '82.4', fat = '24.1', profile }: Setup = {}) {
   const t = text[lang]
-  await page.goto('/')
+  await page.goto('./')
   await page.getByRole('button', { name: lang === 'ar' ? 'العربية' : 'English' }).click()
   await page.getByRole('button', { name: t.welcome.start }).click()
   await page.getByRole('radio', { name: t.profile.male, exact: true }).check()

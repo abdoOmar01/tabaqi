@@ -1,5 +1,5 @@
 {
-  "app": "Body Plan",
+  "app": "Tabaqi",
   "nav": {
     "plan": "Plan",
     "shopping": "Shopping",
@@ -104,7 +104,7 @@
     "export": "Save backup file",
     "import": "Restore from file",
     "importConfirm": "Replace everything in the app with this backup?",
-    "importFailed": "That file isn't a Body Plan backup. Nothing was changed.",
+    "importFailed": "That file isn't a Tabaqi backup. Nothing was changed.",
     "imported": "Backup restored.",
     "exportFailed": "The backup file could not be saved.",
     "erase": "Delete all my data",
@@ -197,7 +197,7 @@
     "disclaimer": "General guidance, not medical advice. Talk to a doctor or dietitian if you have a health condition.",
     "allergyDisclaimer": "Check the label on every packaged food for your allergies.",
     "stopTitle": "A plan needs a professional here",
-    "stopBody": "Body Plan doesn't make meal plans in this situation, because the wrong targets could harm you. A doctor or dietitian can use your InBody sheet to make one that is safe.",
+    "stopBody": "Tabaqi doesn't make meal plans in this situation, because the wrong targets could harm you. A doctor or dietitian can use your InBody sheet to make one that is safe.",
     "stopReasons": {
       "under18": "You're under 18",
       "pregnancy": "Pregnant or breastfeeding",

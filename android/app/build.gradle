@@ -8,10 +8,10 @@ def androidxJunitVersion = rootProject.ext.androidxJunitVersion
 def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
 
 android {
-    namespace = "io.github.abdoomar01.bodyplan"
+    namespace = "io.github.abdoomar01.tabaqi"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "io.github.abdoomar01.bodyplan"
+        applicationId "io.github.abdoomar01.tabaqi"
         minSdkVersion rootProject.ext.minSdkVersion
         // Each CI build counts up, so a newer APK always installs over an older one.
         versionCode((System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger())

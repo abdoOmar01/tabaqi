@@ -16,7 +16,7 @@ export type AppData = z.infer<typeof appDataSchema>
 
 export const emptyData = (lang: AppData['lang']): AppData => ({ version: 1, lang, profile: null, scans: [], plan: null, ticked: [] })
 
-/** Reads saved or imported JSON. Null when it is not usable Body Plan data. */
+/** Reads saved or imported JSON. Null when it is not usable Tabaqi data. */
 export function parseAppData(json: string): AppData | null {
   let raw: unknown
   try {

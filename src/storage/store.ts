@@ -1,6 +1,7 @@
 import { Preferences } from '@capacitor/preferences'
 import { type AppData, parseAppData } from './appData.ts'
 
+// The app's first name. Changing it would orphan everyone's saved data.
 const KEY = 'body-plan'
 const UNREADABLE_KEY = 'body-plan-unreadable'
 

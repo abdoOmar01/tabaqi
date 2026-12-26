@@ -5,7 +5,7 @@ import type { AppData } from './appData.ts'
 
 /** Browser: downloads a file. Android: opens the share sheet, since web downloads don't work there. */
 export async function exportBackup(data: AppData, date: string) {
-  const name = `body-plan-${date}.json`
+  const name = `tabaqi-${date}.json`
   const json = JSON.stringify(data, null, 2)
   if (Capacitor.isNativePlatform()) {
     const { uri } = await Filesystem.writeFile({ path: name, data: json, directory: Directory.Cache, encoding: Encoding.UTF8 })

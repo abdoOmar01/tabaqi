@@ -6,6 +6,7 @@ export function Welcome({ onStart }: { onStart: () => void }) {
   const { t } = useTranslation()
   return (
     <main className="welcome">
+      <p className="wordmark">{t('app')}</p>
       <LanguagePicker />
       <div className="sheet-art" aria-hidden="true">
         {[62, 38, 81, 50].map((w, i) => (

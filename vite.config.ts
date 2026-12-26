@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       workbox: { globPatterns: ['**/*.{js,css,html,svg,png,woff2}'] },
       manifest: {
-        name: 'Body Plan',
-        short_name: 'Body Plan',
+        name: 'Tabaqi',
+        short_name: 'Tabaqi',
         description: 'Turn an InBody result into a 7-day meal plan.',
         display: 'standalone',
         start_url: '.',

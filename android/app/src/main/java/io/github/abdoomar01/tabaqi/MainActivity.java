@@ -1,4 +1,4 @@
-package io.github.abdoomar01.bodyplan;
+package io.github.abdoomar01.tabaqi;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;

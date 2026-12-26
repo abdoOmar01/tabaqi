@@ -53,7 +53,7 @@ test('Arabic digits and decimal marks are accepted', async ({ page }) => {
 })
 
 test('form errors explain themselves and take focus', async ({ page }) => {
-  await page.goto('/#/start')
+  await page.goto('./#/start')
   await page.getByLabel(t.profile.age, { exact: true }).fill('7')
   await page.getByRole('button', { name: t.common.continue }).click()
   await expect(page.getByText(t.profile.sexNeeded)).toBeVisible()
@@ -64,7 +64,7 @@ test('form errors explain themselves and take focus', async ({ page }) => {
 
 test('a mismatched BMR is questioned once, then accepted', async ({ page }) => {
   await onboard(page)
-  await page.goto('/#/scans/new')
+  await page.goto('./#/scans/new')
   await page.getByLabel(t.scan.weightKg).fill('80')
   await page.getByLabel(t.scan.bodyFatPct).fill('22')
   await page.getByLabel(t.scan.bmrKcal).fill('1200')
@@ -72,7 +72,7 @@ test('a mismatched BMR is questioned once, then accepted', async ({ page }) => {
   await expect(page.getByText(t.scan.warnings.bmr)).toBeVisible()
   await page.getByRole('button', { name: t.scan.saveAnyway }).click()
   await expect(page.getByRole('heading', { name: t.plan.title, exact: true })).toBeVisible()
-  await page.goto('/#/scans')
+  await page.goto('./#/scans')
   await expect(page.locator('.history li')).toHaveCount(2)
   await expect(page.getByText('-2.4')).toBeVisible()
 })
@@ -88,7 +88,7 @@ test('medical conditions and unsafe fat loss stop the plan', async ({ page }) =>
   await page.getByRole('button', { name: t.common.save, exact: true }).click()
   await expect(page.locator('.dish')).toHaveCount(4)
 
-  await page.goto('/#/scans/new')
+  await page.goto('./#/scans/new')
   await page.getByLabel(t.scan.weightKg).fill('55')
   await page.getByLabel(t.scan.bodyFatPct).fill('15')
   await page.getByRole('button', { name: t.common.save }).click()
@@ -100,12 +100,12 @@ test('medical conditions and unsafe fat loss stop the plan', async ({ page }) =>
 
 test('a new allergy and Ramadan mode rebuild the week', async ({ page }) => {
   await onboard(page)
-  await page.goto('/#/profile')
+  await page.goto('./#/profile')
   await page.getByRole('checkbox', { name: t.profile.allergyOptions.dairy, exact: true }).check()
   await page.getByRole('switch', { name: t.profile.ramadan }).check()
   await page.getByRole('button', { name: t.common.save, exact: true }).click()
   await expect(page.locator('.meal h2')).toHaveText([t.plan.slots.iftar, t.plan.slots.eveningSnack, t.plan.slots.suhoor])
-  await page.goto('/#/shopping')
+  await page.goto('./#/shopping')
   await expect(page.getByRole('heading', { name: t.shopping.groups.protein })).toBeVisible()
   await expect(page.getByRole('heading', { name: t.shopping.groups.dairy, exact: true })).toHaveCount(0)
 })
@@ -114,7 +114,7 @@ test('backup survives erasing everything', async ({ page }) => {
   page.on('dialog', (d) => d.accept())
   await onboard(page)
   const dish = await page.locator('.dish h3').first().textContent()
-  await page.goto('/#/profile')
+  await page.goto('./#/profile')
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: t.profile.export }).click()])
   const file = await download.path()
   expect(JSON.parse(readFileSync(file, 'utf8')).version).toBe(1)
@@ -130,7 +130,7 @@ test('backup survives erasing everything', async ({ page }) => {
 
 test('unreadable saved data is set aside, not lost', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('CapacitorStorage.body-plan', '{broken'))
-  await page.goto('/')
+  await page.goto('./')
   await expect(page.getByRole('button', { name: t.welcome.start })).toBeVisible()
   expect(await page.evaluate(() => localStorage.getItem('CapacitorStorage.body-plan-unreadable'))).toBe('{broken')
 })

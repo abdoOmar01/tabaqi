@@ -141,6 +141,7 @@ details ol { padding-inline-start: 1.25rem; display: grid; gap: 0.4rem; }
 /* ---------- Welcome ---------- */
 
 .welcome { max-inline-size: 520px; min-block-size: 100dvh; align-content: center; padding-block-end: 2rem; gap: 1.1rem; }
+.wordmark { font-size: 1.35rem; font-weight: 700; color: var(--brand); }
 .welcome h1 { font-size: clamp(1.9rem, 8vw, 2.5rem); line-height: 1.15; }
 .sheet-art { display: grid; gap: 0.7rem; margin-block: 1rem; }
 .sheet-art span { display: block; block-size: 14px; background: linear-gradient(to right, var(--rule) 33.3%, var(--wash) 33.3% 66.6%, var(--rule) 66.6%); }

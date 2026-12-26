@@ -3,6 +3,7 @@ name: CI
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -50,7 +51,7 @@ jobs:
           tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           "$tools/aapt2" dump badging "$apk" > badging.txt
           head -5 badging.txt
-          grep -q "package: name='io.github.abdoomar01.bodyplan' versionCode='$GITHUB_RUN_NUMBER'" badging.txt
+          grep -q "package: name='io.github.abdoomar01.tabaqi' versionCode='$GITHUB_RUN_NUMBER'" badging.txt
           unzip -l "$apk" > files.txt
           grep -q "assets/public/index.html" files.txt
           grep -qE "assets/public/assets/index-.*\.js" files.txt
@@ -59,6 +60,30 @@ jobs:
           grep -qi "b450aaed47327108e03320722b2c5895fd3864f6b09091fa1d1e2ee8f5159191" certs.txt
       - uses: actions/upload-artifact@v6
         with:
-          name: body-plan-apk
+          name: tabaqi-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+  # GitHub Pages needs a public repository on the free plan, so this waits until it is one.
+  deploy:
+    needs: [unit, browser]
+    if: github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: dist }
+      - id: deployment
+        uses: actions/deploy-pages@v5
