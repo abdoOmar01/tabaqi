@@ -92,6 +92,7 @@ test('medical conditions and unsafe fat loss stop the plan', async ({ page }) =>
   await page.getByLabel(t.scan.weightKg).fill('55')
   await page.getByLabel(t.scan.bodyFatPct).fill('15')
   await page.getByRole('button', { name: t.common.save }).click()
+  await expect(page.locator('.toast')).toHaveText(t.profile.savedOnly)
   await expect(page.getByText(t.plan.lossReasons.lowBmi)).toBeVisible()
   await page.getByRole('button', { name: t.profile.goalOptions.maintain.title }).click()
   await expect(page.locator('.dish')).toHaveCount(4)

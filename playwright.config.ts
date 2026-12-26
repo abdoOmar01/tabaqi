@@ -5,7 +5,8 @@ export default defineConfig({
   fullyParallel: true,
   reporter: 'list',
   use: { baseURL: 'http://localhost:4173' },
-  webServer: { command: 'npm run build && npm run preview', url: 'http://localhost:4173', reuseExistingServer: !process.env.CI },
+  // Always a fresh build: a leftover server would quietly test old code.
+  webServer: { command: 'npm run build && npm run preview', url: 'http://localhost:4173', reuseExistingServer: false },
   projects: [
     { name: 'phone', use: { ...devices['Pixel 7'] } },
     { name: 'desktop', use: { ...devices['Desktop Chrome'] }, grepInvert: /@phone/ },

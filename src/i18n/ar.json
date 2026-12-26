@@ -110,7 +110,8 @@
     "erase": "حذف كل بياناتي",
     "eraseConfirm": "هل تريد حذف ملفك ونتائج InBody والخطة من هذا الجهاز؟ لا يمكن التراجع عن ذلك.",
     "sources": "القيم الغذائية: USDA FoodData Central (SR Legacy) عبر بيانات TempoLife (tempolife.app، رخصة CC BY 4.0). السعرات أثناء الراحة: معادلة Katch-McArdle.",
-    "sexNeeded": "اختر ذكر أو أنثى"
+    "sexNeeded": "اختر ذكر أو أنثى",
+    "savedOnly": "تم الحفظ."
   },
   "scan": {
     "newTitle": "نتيجة InBody جديدة",

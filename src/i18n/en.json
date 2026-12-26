@@ -110,7 +110,8 @@
     "erase": "Delete all my data",
     "eraseConfirm": "Delete your profile, InBody results and plan from this device? This can't be undone.",
     "sources": "Nutrition values: USDA FoodData Central (SR Legacy), via the TempoLife food dataset (tempolife.app, CC BY 4.0). Resting calories: Katch-McArdle formula.",
-    "sexNeeded": "Choose male or female"
+    "sexNeeded": "Choose male or female",
+    "savedOnly": "Saved."
   },
   "scan": {
     "newTitle": "New InBody result",

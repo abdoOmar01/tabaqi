@@ -93,8 +93,9 @@ export function ScanEditor({ id }: { id: string }) {
         submitLabel={t('common.save')}
         onSave={(s) => {
           const scans = sortScans([...data.scans.filter((x) => x.id !== s.id), s])
-          update({ scans, plan: makePlan(data.profile, scans), ticked: [] })
-          notify(t('profile.saved'))
+          const plan = makePlan(data.profile, scans)
+          update({ scans, plan, ticked: [] })
+          notify(t(plan ? 'profile.saved' : 'profile.savedOnly'))
           go('plan', true)
         }}
       />

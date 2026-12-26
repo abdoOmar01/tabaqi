@@ -22,8 +22,9 @@ export function ProfileScreen() {
         submitLabel={t('common.save')}
         onSave={(profile) => {
           // Always rebuild: a new allergy must never leave an old meal behind.
-          update({ profile, plan: makePlan(profile, data.scans), ticked: [] })
-          notify(t('profile.saved'))
+          const plan = makePlan(profile, data.scans)
+          update({ profile, plan, ticked: [] })
+          notify(t(plan ? 'profile.saved' : 'profile.savedOnly'))
           go('plan')
         }}
       />
