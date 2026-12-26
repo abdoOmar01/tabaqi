@@ -48,7 +48,8 @@ jobs:
         run: |
           apk=android/app/build/outputs/apk/debug/app-debug.apk
           tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
-          "$tools/aapt2" dump badging "$apk" | tee badging.txt | head -5
+          "$tools/aapt2" dump badging "$apk" > badging.txt
+          head -5 badging.txt
           grep -q "package: name='io.github.abdoomar01.bodyplan' versionCode='$GITHUB_RUN_NUMBER'" badging.txt
           unzip -l "$apk" > files.txt
           grep -q "assets/public/index.html" files.txt
