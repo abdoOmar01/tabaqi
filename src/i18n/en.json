@@ -1,0 +1,272 @@
+{
+  "app": "Body Plan",
+  "nav": {
+    "plan": "Plan",
+    "shopping": "Shopping",
+    "scans": "InBody",
+    "profile": "Profile"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "optional": "optional",
+    "continue": "Continue",
+    "required": "Enter a number",
+    "range": "Enter a number from {{min}} to {{max}}",
+    "dateNeeded": "Choose a date, today or earlier",
+    "saveFailed": "Your changes could not be saved on this device. Free up some space and try again.",
+    "comma": ", "
+  },
+  "welcome": {
+    "title": "Your InBody sheet, turned into a week of meals",
+    "body": "Type in the numbers from your InBody result. You get daily calorie and protein targets, a 7-day meal plan and a shopping list.",
+    "privacy": "Everything stays on this device. No account, no internet needed.",
+    "start": "Start",
+    "import": "I have a backup file"
+  },
+  "profile": {
+    "title": "About you",
+    "intro": "This sets your calorie target and which meals you see.",
+    "sex": "Sex",
+    "male": "Male",
+    "female": "Female",
+    "age": "Age",
+    "heightCm": "Height",
+    "years": "years",
+    "activity": "Activity",
+    "activityOptions": {
+      "sedentary": {
+        "title": "Mostly sitting",
+        "body": "Little or no exercise"
+      },
+      "light": {
+        "title": "Lightly active",
+        "body": "Exercise 1 to 3 days a week"
+      },
+      "moderate": {
+        "title": "Active",
+        "body": "Exercise 3 to 5 days a week"
+      },
+      "high": {
+        "title": "Very active",
+        "body": "Hard exercise 6 or 7 days a week"
+      }
+    },
+    "goal": "Goal",
+    "goalOptions": {
+      "loss": {
+        "title": "Lose fat",
+        "body": "20% fewer calories than you burn"
+      },
+      "maintain": {
+        "title": "Maintain",
+        "body": "Eat what you burn"
+      },
+      "muscle": {
+        "title": "Build muscle",
+        "body": "10% more calories than you burn"
+      }
+    },
+    "meals": "Meals a day",
+    "ramadan": "Ramadan mode",
+    "ramadanBody": "Iftar, an evening snack and suhoor instead of daytime meals",
+    "vegetarian": "Vegetarian",
+    "vegetarianBody": "No meat, poultry or fish. Eggs and dairy stay in.",
+    "allergies": "Allergies",
+    "allergyOptions": {
+      "nuts": "Tree nuts",
+      "peanuts": "Peanuts",
+      "dairy": "Dairy",
+      "gluten": "Gluten",
+      "eggs": "Eggs",
+      "fish": "Fish",
+      "shellfish": "Shellfish",
+      "soy": "Soy",
+      "sesame": "Sesame"
+    },
+    "allergyNote": "Meals with these foods are left out. Packaged foods can still contain traces, so always check labels.",
+    "dislikes": "Foods you don't eat",
+    "dislikesPick": "Choose foods",
+    "dislikesCount": "{{n}} chosen",
+    "conditions": "Do any of these apply to you?",
+    "conditionOptions": {
+      "pregnancy": "Pregnant or breastfeeding",
+      "kidney": "Kidney disease",
+      "glucoseMedication": "Insulin or tablets that lower blood sugar",
+      "eatingDisorder": "Current or past eating disorder"
+    },
+    "saved": "Saved. Your plan has been updated.",
+    "language": "Language",
+    "backup": "Backup",
+    "backupBody": "Your data is only on this device. Save a file to move it to another one or keep it safe.",
+    "export": "Save backup file",
+    "import": "Restore from file",
+    "importConfirm": "Replace everything in the app with this backup?",
+    "importFailed": "That file isn't a Body Plan backup. Nothing was changed.",
+    "imported": "Backup restored.",
+    "exportFailed": "The backup file could not be saved.",
+    "erase": "Delete all my data",
+    "eraseConfirm": "Delete your profile, InBody results and plan from this device? This can't be undone.",
+    "sources": "Nutrition values: USDA FoodData Central (SR Legacy), via the TempoLife food dataset (tempolife.app, CC BY 4.0). Resting calories: Katch-McArdle formula.",
+    "sexNeeded": "Choose male or female"
+  },
+  "scan": {
+    "newTitle": "New InBody result",
+    "editTitle": "Edit InBody result",
+    "intro": "Copy the numbers from your sheet. Only weight and body fat are needed.",
+    "main": "Needed for your plan",
+    "more": "Also on the sheet",
+    "moreBody": "Adding your basal metabolic rate makes the calorie target more personal.",
+    "date": "Test date",
+    "weightKg": "Weight",
+    "bodyFatPct": "Percent body fat (PBF)",
+    "skeletalMuscleKg": "Skeletal muscle mass (SMM)",
+    "bmrKcal": "Basal metabolic rate (BMR)",
+    "visceralFatLevel": "Visceral fat level",
+    "bodyWaterL": "Total body water",
+    "inbodyScore": "InBody score",
+    "warnTitle": "Check these against your sheet",
+    "warnings": {
+      "bmr": "The basal metabolic rate doesn't fit the weight and body fat you entered.",
+      "muscle": "The skeletal muscle mass doesn't fit the weight and body fat you entered.",
+      "water": "The total body water doesn't fit the weight and body fat you entered."
+    },
+    "saveAnyway": "They're correct, save"
+  },
+  "scans": {
+    "title": "InBody results",
+    "add": "Add result",
+    "latest": "Latest result",
+    "history": "All results",
+    "bmi": "BMI",
+    "fatFree": "Fat-free mass",
+    "typical": "typical {{range}}",
+    "under": "Under",
+    "normal": "Typical",
+    "over": "Over",
+    "since": "Change since {{date}}",
+    "deleteConfirm": "Delete the result from {{date}}?",
+    "last": "Add another result before deleting this one. Your plan is built on it."
+  },
+  "plan": {
+    "title": "Your week",
+    "day": "Day {{n}}",
+    "targets": "Daily targets",
+    "forDay": "Day {{n}} compared with your targets",
+    "kcal": "Calories",
+    "protein": "Protein",
+    "carbs": "Carbs",
+    "fat": "Fat",
+    "fibre": "Fibre",
+    "water": "Water",
+    "slots": {
+      "breakfast": "Breakfast",
+      "morningSnack": "Morning snack",
+      "lunch": "Lunch",
+      "afternoonSnack": "Afternoon snack",
+      "dinner": "Dinner",
+      "suhoor": "Suhoor",
+      "iftar": "Iftar",
+      "eveningSnack": "Evening snack"
+    },
+    "method": "How to make it",
+    "leftOut": "Left out for you: {{foods}}",
+    "swap": "Swap",
+    "swapLabel": "Swap {{dish}} for another dish",
+    "swapped": "Changed to {{dish}}",
+    "noSwap": "No other dish fits your food choices.",
+    "regenerate": "Make a new week",
+    "regenerateConfirm": "Replace all 7 days with new meals?",
+    "missed": "This day is outside the target for: {{list}}. Swapping a dish may bring it closer.",
+    "how": "How these were worked out",
+    "howBmrSheet": "Your InBody sheet gives a resting burn of {{bmr}} kcal a day.",
+    "howBmrFormula": "Your fat-free mass of {{ffm}} kg gives a resting burn of about {{bmr}} kcal a day.",
+    "howMaintenance": "With your activity level, you burn about {{maintenance}} kcal a day.",
+    "howGoal": {
+      "loss": "To lose fat, the target is 20% below that.",
+      "maintain": "To maintain, the target matches that.",
+      "muscle": "To build muscle, the target is 10% above that."
+    },
+    "howMinimum": "That came out below the safe minimum, so the target was raised to {{kcal}} kcal.",
+    "howProtein": "Protein is {{perKg}} g per kg of fat-free mass. Fat is about 28% of calories, and carbs make up the rest.",
+    "waterTip": "Water: about {{l}} litres a day.",
+    "waterTipRamadan": "Water: about {{l}} litres, spread between iftar and suhoor.",
+    "disclaimer": "General guidance, not medical advice. Talk to a doctor or dietitian if you have a health condition.",
+    "allergyDisclaimer": "Check the label on every packaged food for your allergies.",
+    "stopTitle": "A plan needs a professional here",
+    "stopBody": "Body Plan doesn't make meal plans in this situation, because the wrong targets could harm you. A doctor or dietitian can use your InBody sheet to make one that is safe.",
+    "stopReasons": {
+      "under18": "You're under 18",
+      "pregnancy": "Pregnant or breastfeeding",
+      "kidney": "Kidney disease",
+      "glucoseMedication": "Medication that lowers blood sugar",
+      "eatingDisorder": "Current or past eating disorder"
+    },
+    "lossTitle": "Losing fat isn't a safe goal right now",
+    "lossReasons": {
+      "lowBmi": "Your weight is already low for your height.",
+      "lowBodyFat": "Your body fat is already very low."
+    },
+    "lossBody": "Choose another goal to get a plan.",
+    "emptyTitle": "No meals fit these choices",
+    "emptyBody": "Your allergies and food choices rule out every breakfast or main dish. Remove some of the foods you don't eat to get a plan.",
+    "editProfile": "Edit profile",
+    "band": "The shaded band is the accepted range around each target."
+  },
+  "shopping": {
+    "title": "Shopping for the week",
+    "intro": "Weights are what to buy: raw meat and fish, dry rice, pasta and beans. Spices and salt aren't listed.",
+    "left_one": "{{count}} item left",
+    "left_other": "{{count}} items left",
+    "done": "All done",
+    "groups": {
+      "protein": "Meat, fish, eggs and tofu",
+      "dairy": "Dairy",
+      "legumes": "Beans and lentils",
+      "grains": "Grains and bread",
+      "vegetables": "Vegetables",
+      "fruit": "Fruit",
+      "nuts": "Nuts and seeds",
+      "pantry": "Oils and pantry"
+    },
+    "dry": "dry",
+    "raw": "raw"
+  },
+  "state": {
+    "cooked": "cooked",
+    "canned": "canned",
+    "dry": "dry"
+  },
+  "unit": {
+    "cm": "cm",
+    "kgOnly": "kg",
+    "percent": "%",
+    "kcalOnly": "kcal",
+    "lOnly": "L",
+    "g": "{{n}} g",
+    "kg": "{{n}} kg",
+    "kcal": "{{n}} kcal",
+    "l": "{{n}} L",
+    "about": "about {{x}}",
+    "cup_one": "{{n}} cup",
+    "cup_other": "{{n}} cups",
+    "tbsp_one": "{{n}} tbsp",
+    "tbsp_other": "{{n}} tbsp",
+    "tsp_one": "{{n}} tsp",
+    "tsp_other": "{{n}} tsp",
+    "piece_one": "{{n}} piece",
+    "piece_other": "{{n}} pieces",
+    "slice_one": "{{n}} slice",
+    "slice_other": "{{n}} slices",
+    "loaf_one": "{{n}} loaf",
+    "loaf_other": "{{n}} loaves",
+    "cupPart": "{{n}} cup",
+    "tbspPart": "{{n}} tbsp",
+    "tspPart": "{{n}} tsp",
+    "piecePart": "{{n}} piece",
+    "slicePart": "{{n}} slice",
+    "loafPart": "{{n}} loaf"
+  }
+}

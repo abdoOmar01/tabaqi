@@ -17,10 +17,25 @@ export type Text = Record<Lang, string>
 
 /* ---------- User data (stored on the device) ---------- */
 
+/** Accepted values for typed-in numbers; forms and validation both read these. */
+export const RANGES = {
+  age: [10, 100],
+  heightCm: [120, 230],
+  weightKg: [30, 300],
+  bodyFatPct: [3, 70],
+  skeletalMuscleKg: [8, 80],
+  bmrKcal: [700, 4000],
+  visceralFatLevel: [1, 30],
+  bodyWaterL: [12, 120],
+  inbodyScore: [0, 120],
+} as const satisfies Record<string, readonly [number, number]>
+export type NumberField = keyof typeof RANGES
+const ranged = (f: NumberField) => z.number().min(RANGES[f][0]).max(RANGES[f][1])
+
 export const profileSchema = z.object({
   sex: z.enum(['male', 'female']),
-  age: z.number().int().min(10).max(100),
-  heightCm: z.number().min(120).max(230),
+  age: ranged('age').int(),
+  heightCm: ranged('heightCm'),
   activity: z.enum(ACTIVITIES),
   goal: z.enum(GOALS),
   vegetarian: z.boolean(),
@@ -36,13 +51,13 @@ export type Profile = z.infer<typeof profileSchema>
 export const scanSchema = z.object({
   id: z.string(),
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
-  weightKg: z.number().min(30).max(300),
-  bodyFatPct: z.number().min(3).max(70),
-  skeletalMuscleKg: z.number().min(8).max(80).optional(),
-  bmrKcal: z.number().min(700).max(4000).optional(),
-  visceralFatLevel: z.number().min(1).max(30).optional(),
-  bodyWaterL: z.number().min(12).max(120).optional(),
-  inbodyScore: z.number().min(0).max(120).optional(),
+  weightKg: ranged('weightKg'),
+  bodyFatPct: ranged('bodyFatPct'),
+  skeletalMuscleKg: ranged('skeletalMuscleKg').optional(),
+  bmrKcal: ranged('bmrKcal').optional(),
+  visceralFatLevel: ranged('visceralFatLevel').optional(),
+  bodyWaterL: ranged('bodyWaterL').optional(),
+  inbodyScore: ranged('inbodyScore').optional(),
 })
 export type InBodyScan = z.infer<typeof scanSchema>
 

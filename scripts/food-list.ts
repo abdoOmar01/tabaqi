@@ -16,7 +16,7 @@ export const foodList: Entry[] = [
   f('chicken-breast', 'Chicken breast', 'صدر دجاج', 'protein', 'protein', 10, 'Chicken, breast, meat only, cooked, roasted', meat),
   f('chicken-thigh', 'Chicken thigh, skinless', 'ورك دجاج منزوع الجلد', 'protein', 'protein', 10, 'Chicken, thigh, meat only, cooked, roasted', meat),
   f('turkey-breast', 'Turkey breast', 'صدر ديك رومي', 'protein', 'protein', 10, 'Turkey, whole, breast, meat only, cooked', meat),
-  f('beef-mince', 'Lean minced beef (5% fat)', 'لحم بقري مفروم قليل الدهن (٥٪)', 'protein', 'protein', 10, 'Beef, ground, 95% lean meat / 5% fat, loaf, cooked', meat),
+  f('beef-mince', 'Lean minced beef (5% fat)', 'لحم بقري مفروم قليل الدهن (5%)', 'protein', 'protein', 10, 'Beef, ground, 95% lean meat / 5% fat, loaf, cooked', meat),
   f('beef-stew', 'Lean stewing beef', 'لحم بقري مكعبات قليل الدهن', 'protein', 'protein', 10, 'Beef, chuck for stew, cooked, braised', { ...meat, buyFactor: 1.5, pickKcal: 191 }),
   f('beef-steak', 'Sirloin steak, trimmed', 'ستيك بقري منزوع الدهن', 'protein', 'protein', 10, 'Beef, top sirloin, steak, cooked, broiled', { ...meat, pickKcal: 183 }),
   f('lamb-cubes', 'Lean lamb cubes', 'لحم ضأن مكعبات قليل الدهن', 'protein', 'protein', 10, 'Lamb, cubed for stew or kabob (leg and shoulder), cooked, broiled', meat),
